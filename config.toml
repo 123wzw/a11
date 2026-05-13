@@ -1,0 +1,25 @@
+[network]
+ip_address = "192.168.1.100"
+subnet_mask = "255.255.255.0"
+gateway = "192.168.1.1"
+dns = "8.8.8.8"
+
+[mqtt]
+broker = "mqtt.example.com"
+port = 1883
+username = "user"
+password = "pass"
+client_id = "edge-gateway-001"
+topic_prefix = "industrial/gateway"
+
+[modbus]
+enabled = true
+slave_id = 1
+baud_rate = 9600
+parity = "N"
+stop_bits = 1
+
+[logging]
+level = "info"
+file_path = "/var/log/gateway.log"
+max_size = 10485760
